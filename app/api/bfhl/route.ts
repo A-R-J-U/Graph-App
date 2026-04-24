@@ -7,7 +7,7 @@ import {
   hasCycle,
 } from "@/Util/Graph";
 
-// ─── TYPES ─────────────────────────────────────────────
+
 
 type Tree = {
   [key: string]: Tree;
@@ -27,7 +27,7 @@ type Hierarchy =
       depth?: never;
     };
 
-// ─── API ROUTE ─────────────────────────────────────────
+
 
 export async function POST(req: Request) {
   try {
@@ -102,7 +102,7 @@ export async function POST(req: Request) {
 
       let root: string;
       if (roots.length === 0) {
-        root = [...comp].sort()[0]; // cycle
+        root = [...comp].sort()[0]; 
       } else {
         root = roots.sort()[0];
       }

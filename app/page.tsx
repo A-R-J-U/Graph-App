@@ -83,7 +83,7 @@ export default function Home() {
     <main className="min-h-screen bg-[#0f1117] text-gray-100 px-4 py-8">
       <div className="max-w-2xl mx-auto space-y-6">
  
-        {/* Header */}
+     
         <div className="border-b border-gray-800 pb-4">
           <h1 className="text-xl font-bold tracking-tight">BFHL — Node Hierarchy Analyzer</h1>
           <p className="text-gray-500 text-xs mt-1">
@@ -92,7 +92,6 @@ export default function Home() {
           </p>
         </div>
  
-        {/* Input */}
         <div className="space-y-2">
           <label className="text-xs font-medium text-gray-400 uppercase tracking-wider">
             Edge Input
@@ -112,19 +111,17 @@ export default function Home() {
             {loading ? "Processing..." : "Submit"}
           </button>
         </div>
- 
-        {/* Error */}
+
         {error && (
           <div className="text-sm text-red-400 bg-red-950/40 border border-red-800 px-3 py-2 rounded">
             {error}
           </div>
         )}
  
-        {/* Result */}
+ 
         {result && (
           <div className="space-y-6">
  
-            {/* User Info */}
             <div className="bg-gray-900 border border-gray-800 rounded p-4 text-sm space-y-1">
               <div className="flex justify-between">
                 <span className="text-gray-500">User ID</span>
@@ -140,7 +137,7 @@ export default function Home() {
               </div>
             </div>
  
-            {/* Summary */}
+          
             <div>
               <p className="text-xs font-medium text-gray-400 uppercase tracking-wider mb-2">Summary</p>
               <div className="grid grid-cols-3 gap-3 text-center text-sm">
@@ -161,7 +158,6 @@ export default function Home() {
               </div>
             </div>
  
-            {/* Hierarchies */}
             <div>
               <p className="text-xs font-medium text-gray-400 uppercase tracking-wider mb-2">
                 Hierarchies ({result.hierarchies.length})
@@ -200,7 +196,7 @@ export default function Home() {
               </div>
             </div>
  
-            {/* Invalid + Duplicates */}
+
             <div className="grid grid-cols-2 gap-4">
               <div>
                 <p className="text-xs font-medium text-gray-400 uppercase tracking-wider mb-2">Invalid Entries</p>
